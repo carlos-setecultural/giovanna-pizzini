@@ -277,7 +277,81 @@ usando as cores da identidade, e uma página temporária `content/molduras.md`
 compara as três com a mesma pintura. Essa página **não está no git** e deve
 ser apagada depois da escolha — é bastidor, não entra no site.
 
-- [ ] Escolher entre A (passe-partout), B (fio e sombra) e C (moldura fina).
-- [ ] Aplicar a escolhida só onde cabe: pintura, desenho e fotografia
-      impressa. Registro de performance e de instalação fica sem moldura.
-- [ ] Apagar `content/molduras.md` depois da escolha.
+- [x] Escolhida a C (moldura fina), com o filete em tom de madeira.
+- [x] Aplicada só onde cabe: pintura e fotografia impressa. Registro de
+      performance e de instalação ficou sem moldura.
+- [x] `content/molduras.md` apagada.
+
+## As pastas da Giovanna entraram no site (08/12/2026)
+
+Três pastas no Drive, 6,6 GB, lidas por streaming — nada foi baixado para a
+máquina. Entrou a pasta **"Site"**, que é a curada: 50 fotos tratadas em
+1400 px, JPEG a 82%, sem EXIF nem GPS, somando 6,5 MB. O **"Acervo de imagens
+da Gi"** (684 arquivos, 4,4 GB) não foi tocado.
+
+- [x] Cinco páginas de série em `content/trabalhos/`, com as legendas saídas
+      das fichas técnicas da própria artista.
+- [x] `/trabalhos/` virou índice das séries; cada uma leva à sua página.
+- [x] `/laboratorio/` criada, com os vídeos marcados para publicar.
+- [x] Menu ganhou "Laboratório".
+- [x] Moldura: escolhida a **opção C**, com o filete em tom de madeira, tirado
+      da paleta (`--cor-madeira`). Entra só em obra plana e quando a foto
+      mostra a obra de borda a borda. Instalação, escultura e performance
+      ficam sem.
+- [x] A foto de ENTRE PELES que era um print do Photoshop saiu: a série agora
+      tem as fotografias de verdade.
+- [ ] As fotos antigas do protótipo em `assets/img/series/` não são mais
+      usadas por ninguém e podem ser apagadas.
+
+### Conflitos nas fichas — só a artista resolve
+
+- [ ] **Corpos Difusos, Sem título X:** a pasta diz 2025, a ficha técnica diz
+      2024. Está no site como 2024, que é o que a ficha afirma.
+- [ ] **Projeções sobre a pele, Sem título II:** a pasta diz 2023, a ficha diz
+      2024. Está no site como 2024.
+- [ ] **ENTRE PELES, o número VI:** há duas pastas disputando o mesmo número —
+      "Sem título V I", cujo arquivo se chama "Sem titulo VI", e "Sem título,
+      VI", com outra imagem. A primeira entrou como VI; a segunda está no site
+      sem título e sem ficha, esperando resposta.
+- [ ] **ENTRE PELES, Sem título IV:** o arquivo se chama "Consitência perene".
+      É outro título da mesma obra, ou é o título verdadeiro?
+- [ ] **ENTRE PELES não tem IX.** Existe e ficou de fora, ou a numeração pula?
+
+### Obras que entraram sem ficha técnica
+
+Estão no site com "Ficha técnica a confirmar". Falta título completo, ano,
+técnica e dimensões.
+
+- [ ] ENTRE PELES: Sem título V, VI, VIII, X e XI.
+- [ ] Conjunções do Vazio: as três pinturas. Não veio ficha nenhuma dessa
+      série, e as fotos são arquivos RAW sem nome.
+
+### Imagens que ficaram de fora, e por quê
+
+- [ ] **Fotos com rosto de público reconhecível** — há várias, tanto na
+      montagem de "Aquilo que está entre" quanto na performance. Pela regra do
+      projeto, foto de pessoa só com autorização de publicação e crédito.
+      Entraram apenas os quadros em que se vê a artista ou mãos anônimas.
+- [ ] **Bioformações II:** a pasta traz dois arquivos chamados "ChatGPT Image".
+      Comparados com as três fotos RAW da mesma obra, mostram a mesma
+      estrutura de vidro — são versões retocadas, com o fundo limpo, e não
+      obras inventadas. No site entraram as fotografias originais. Vale
+      confirmar com a Giovanna se ela quer as versões limpas no lugar.
+- [ ] **Conjunções do Vazio:** os arquivos "Pintura Abstrata em Tons Terrosos"
+      e "Com moldura" mostram **duas pinturas diferentes entre si e diferentes
+      das três fotografadas na mesma pasta**. Não entraram no site. Precisa
+      saber o que são antes de qualquer uso — se forem imagem gerada, não
+      podem aparecer como registro de obra.
+
+### Vídeo
+
+Oito arquivos, somando mais de 1,2 GB; o da performance sozinho tem 1,1 GB.
+Vídeo não entra no repositório: o git não lida bem com arquivo grande e a
+Cloudflare recusa acima de 25 MB. Cada vídeo está marcado na página com o nome
+do arquivo e o aviso de que falta publicar.
+
+- [ ] Decidir a conta: Vimeo ou YouTube, da Giovanna ou da SETE Cultural.
+- [ ] Publicar os oito e trocar cada cartão pelo vídeo embutido.
+- [ ] Os dois clipes curtos do laboratório vieram baixados do Instagram
+      (prefixo "SaveClip.App"). Pedir o arquivo original: a qualidade é
+      limitada e pode haver crédito de terceiro envolvido.

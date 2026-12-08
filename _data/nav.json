@@ -1,7 +1,26 @@
 [
-  { "label": "Início", "url": "/" },
-  { "label": "O Corpo como Escavação", "url": "/o-corpo-como-escavacao/" },
-  { "label": "Trabalhos", "url": "/trabalhos/" },
-  { "label": "Sobre a artista", "url": "/sobre/" },
-  { "label": "Contato", "url": "/contato/" }
+  {
+    "label": "Início",
+    "url": "/"
+  },
+  {
+    "label": "O Corpo como Escavação",
+    "url": "/o-corpo-como-escavacao/"
+  },
+  {
+    "label": "Trabalhos",
+    "url": "/trabalhos/"
+  },
+  {
+    "label": "Laboratório",
+    "url": "/laboratorio/"
+  },
+  {
+    "label": "Sobre a artista",
+    "url": "/sobre/"
+  },
+  {
+    "label": "Contato",
+    "url": "/contato/"
+  }
 ]

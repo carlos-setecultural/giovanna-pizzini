@@ -90,7 +90,9 @@
   --cor-apoio-2-ink: var(--cor-marrom);    /* texto de apoio sobre o fundo claro */
   --cor-cinza: var(--cor-marrom);
   --cor-cinza-claro: var(--cor-rosado);    /* filetes e bordas */
-  --cor-cinza-fundo: color-mix(in srgb, var(--cor-rosado) 22%, white); /* fundo de card */
+  --cor-cinza-fundo: color-mix(in srgb, var(--cor-rosado) 22%, white);
+  /* Madeira da moldura: ocre queimado puxado para o marrom profundo. */
+  --cor-madeira: color-mix(in srgb, var(--cor-ocre) 55%, var(--cor-marrom)); /* fundo de card */
 
   /* Cardo só em título e no logotipo. Todo o resto — menu, botões,
      legendas, currículo, poema, texto corrido — é Raleway. Duas fontes
@@ -1723,8 +1725,11 @@ body.exposicao::after {
 /* C — Moldura fina: filete escuro por fora, passe-partout branco por
    dentro. Mais presença; combina com pintura. */
 .moldura--fina {
-  padding: clamp(0.3rem, 0.9%, 0.5rem);
-  background: var(--cor-marrom);
+  padding: clamp(0.35rem, 1.1%, 0.6rem);
+  background: linear-gradient(100deg,
+    color-mix(in srgb, var(--cor-madeira) 82%, black) 0%,
+    var(--cor-madeira) 42%,
+    color-mix(in srgb, var(--cor-madeira) 88%, black) 100%);
   box-shadow: 0 20px 40px -24px color-mix(in srgb, var(--cor-marrom) 60%, transparent);
 }
 
@@ -1750,3 +1755,47 @@ body.exposicao::after {
   font-size: 0.95rem;
   font-style: italic;
 }
+
+/* ------------------------------------------------------------------
+   Vídeo ainda não publicado.
+
+   O site não hospeda vídeo: arquivo de vídeo é grande demais para o
+   repositório e para a Cloudflare. Enquanto o vídeo não sobe para o
+   Vimeo ou o YouTube, fica aqui um cartão dizendo qual é o arquivo.
+   Estes cartões saem da página assim que os vídeos forem publicados.
+   ------------------------------------------------------------------ */
+
+.video-a-publicar {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border: 1px dashed var(--cor-cinza-claro);
+  background: var(--cor-cinza-fundo);
+}
+
+.video-a-publicar h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.video-a-publicar p { margin: 0 0 0.75rem; }
+.video-a-publicar p:last-child { margin-bottom: 0; }
+
+.video-a-publicar__ficha {
+  color: var(--cor-cinza);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.video-a-publicar code {
+  font-size: 0.85em;
+  word-break: break-all;
+}
+
+/* Cada série do índice leva ao seu próprio endereço. */
+.serie-longa h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.serie-longa h2 a:hover,
+.serie-longa h2 a:focus { text-decoration: underline; }
