@@ -19,63 +19,52 @@ fronteiras entre interioridade e exterioridade, natureza e técnica.</p>
 <section class="section">
 
 <article class="serie-longa" id="estruturas-do-invisivel">
-  <img src="/assets/img/series/estruturas-do-invisivel.jpg" alt="Fragmentos de biocelulose em tons de âmbar e marrom, suspensos em suportes de acetato empilhados.">
+  <img src="/assets/img/obras/estruturas-do-invisivel/ambar-1.jpg" alt="Placa de biocelulose alaranjada iluminada por trás, com formas escuras suspensas dentro do material.">
   <div class="serie-longa__texto">
-    <h2>Estruturas do Invisível</h2>
-    <p class="ficha">2024 — atualmente</p>
-    <p>Uma série que investiga as camadas não visíveis que moldam o corpo e sua
-    relação com o ambiente. A pesquisa utiliza a biocelulose como extensão da pele,
-    um material orgânico que cresce e se transforma em diálogo com o espaço,
-    operando como membrana sensível entre interior e exterior.</p>
-  </div>
-</article>
-
-<article class="serie-longa" id="corpos-difusos">
-  <img src="/assets/img/series/corpos-difusos.jpg" alt="Impressões fotográficas sobrepostas em tons de ocre, montadas sobre parede clara.">
-  <div class="serie-longa__texto">
-    <h2>Corpos difusos</h2>
-    <p class="ficha">2024 — atualmente</p>
-    <p>Investiga processos de transformação a partir da relação entre organismos
-    vegetais, colônias microbianas e imagem. As próprias fotografias são imersas no
-    chá de kombucha e posteriormente refotografadas, atravessando processos
-    materiais que tensionam permanência e deterioração.</p>
+    <h2><a href="/trabalhos/estruturas-do-invisivel/">Estruturas do Invisível</a></h2>
+    <p class="ficha">2023 — 2026</p>
+    <p>As relações entre matéria, ambiente e percepção, a partir dos encontros entre corpos, organismos e materialidades — aquilo que não é imediatamente visível, mas atravessa a experiência sensorial.</p>
+    <p><a href="/trabalhos/estruturas-do-invisivel/">Ver a série</a></p>
   </div>
 </article>
 
 <article class="serie-longa" id="projecoes-sobre-a-pele">
-  <img src="/assets/img/series/projecoes-sobre-a-pele.jpg" alt="Pequena escultura de biocelulose em tons de âmbar, iluminada por dentro.">
+  <img src="/assets/img/obras/projecoes-sobre-a-pele/moldavel-2.jpg" alt="Escultura de biocelulose em laranja intenso, iluminada por dentro, sobre suporte de vidro.">
   <div class="serie-longa__texto">
-    <h2>Projeções sobre a pele</h2>
+    <h2><a href="/trabalhos/projecoes-sobre-a-pele/">Projeções sobre a pele</a></h2>
     <p class="ficha">2023 — atualmente</p>
-    <p>A artista investiga a materialidade da biocelulose em diferentes suportes e
-    estágios de desenvolvimento, estabelecendo relações com os processos de
-    transformação do corpo. Colônia simbiótica de bactérias e leveduras, a
-    biocelulose opera como metáfora viva para dinâmicas de adaptação, crescimento e
-    instabilidade.</p>
+    <p>A materialidade da biocelulose em diferentes suportes e estágios de desenvolvimento, em relação com os processos de transformação do corpo. Inclui a performance Projeções sobre a mesa.</p>
+    <p><a href="/trabalhos/projecoes-sobre-a-pele/">Ver a série</a></p>
   </div>
 </article>
 
-<article class="serie-longa" id="projecoes-sobre-a-mesa">
-  <img src="/assets/img/series/projecoes-sobre-a-mesa.jpg" alt="Performance: o corpo da artista deitado sobre uma mesa, coberto por películas de biocelulose depositadas pelo público.">
+<article class="serie-longa" id="corpos-difusos">
+  <img src="/assets/img/obras/corpos-difusos/sem-titulo-vii.jpg" alt="Duas imagens empilhadas de biocelulose iluminada por trás, em laranja intenso e âmbar.">
   <div class="serie-longa__texto">
-    <h2>Projeções sobre a Mesa</h2>
-    <p class="ficha">2023 — atualmente</p>
-    <p>Performance em que a artista convida o público a intervir diretamente sobre
-    seu corpo. Disposta sobre uma mesa, ela permanece imóvel enquanto quarenta
-    bioceluloses, cultivadas pela própria artista, são manipuladas e depositadas
-    pelos participantes.</p>
+    <h2><a href="/trabalhos/corpos-difusos/">Corpos Difusos</a></h2>
+    <p class="ficha">2023 — 2025</p>
+    <p>Os processos de transformação e reconfiguração da imagem, a partir das experimentações com materiais orgânicos e dos registros realizados no ateliê.</p>
+    <p><a href="/trabalhos/corpos-difusos/">Ver a série</a></p>
   </div>
 </article>
 
-<article class="serie-longa" id="aquilo-que-esta-entre">
-  <img src="/assets/img/series/aquilo-que-esta-entre.jpg" alt="Instalação sobre base de vidro: recipientes com biocelulose, água e argila, iluminados em luz âmbar.">
+<article class="serie-longa" id="conjuncoes-do-vazio">
+  <img src="/assets/img/obras/conjuncoes-do-vazio/pintura-1.jpg" alt="Pintura em tons de ocre, terracota e cinza, com formas ramificadas que lembram penas ou fósseis.">
   <div class="serie-longa__texto">
-    <h2>Aquilo que está entre</h2>
-    <p class="ficha">2023 — atualmente</p>
-    <p>Nesta instalação, a artista reúne materiais que vêm sendo foco de sua
-    investigação: a biocelulose seca, a argila e a planta carnívora nepenthes. O
-    vidro e a água criam reflexos, pontos de foco e projeções que se articulam ao
-    conjunto, estimulando uma experiência imersiva.</p>
+    <h2><a href="/trabalhos/conjuncoes-do-vazio/">Conjunções do Vazio: O corpo como escavação</a></h2>
+    <p class="ficha">2022 — atualmente</p>
+    <p>A pintura como campo de sedimentação e escavação. Geotintas, pigmentos minerais, carvão e giz pastel cerâmico aproximam a prática pictórica de processos geológicos.</p>
+    <p><a href="/trabalhos/conjuncoes-do-vazio/">Ver a série</a></p>
+  </div>
+</article>
+
+<article class="serie-longa" id="entre-peles">
+  <img src="/assets/img/obras/entre-peles/sem-titulo-vii.jpg" alt="Boca entreaberta coberta por uma película translúcida de biocelulose.">
+  <div class="serie-longa__texto">
+    <h2><a href="/trabalhos/entre-peles/">ENTRE PELES</a></h2>
+    <p class="ficha">2022</p>
+    <p>Fotografias realizadas com o scoby, que se apresenta como uma película sobre a imagem, tensionando os limites entre corpo, matéria e superfície.</p>
+    <p><a href="/trabalhos/entre-peles/">Ver a série</a></p>
   </div>
 </article>
 
@@ -88,32 +77,6 @@ fronteiras entre interioridade e exterioridade, natureza e técnica.</p>
     estabelece uma relação direta com a materialidade da biocelulose, cultivada em
     seu ateliê ao longo de dezoito dias. Os gestos se repetem entre pressionar,
     cobrir e tentar remover, instaurando um embate entre resistência e adaptação.</p>
-  </div>
-</article>
-
-<article class="serie-longa" id="conjuncoes-do-vazio">
-  <img src="/assets/img/obras/scyphocrinites-2025.jpg" alt="Pintura em tons de ocre e terracota sobre tela, com formas ramificadas que lembram um fóssil marinho.">
-  <div class="serie-longa__texto">
-    <h2>Conjunções do Vazio: O corpo como escavação</h2>
-    <p class="ficha">2022 — atualmente</p>
-    <p>A pintura como campo de sedimentação e escavação. Geotintas, pigmentos
-    minerais, carvão e giz pastel cerâmico aproximam a prática pictórica de
-    processos geológicos e ecológicos. A matéria não é apenas meio, mas território
-    ativo.</p>
-    <p><a href="/o-corpo-como-escavacao/">Ver a exposição O Corpo como Escavação</a></p>
-  </div>
-</article>
-
-<article class="serie-longa" id="entre-peles">
-  <img src="/assets/img/series/entre-peles.jpg" alt="Fotografia aproximada de uma boca coberta por película translúcida de biocelulose.">
-  <div class="serie-longa__texto">
-    <h2>ENTRE PELES</h2>
-    <p class="ficha">2022 — 2023</p>
-    <p>Série de fotografias realizadas com o scoby, que se apresenta como uma
-    película sobre a imagem, tensionando os limites entre corpo, matéria e
-    superfície. O material foi sobreposto ao corpo da artista, que realizou os
-    registros de forma autônoma, utilizando o visor da câmera e o disparo por
-    temporizador.</p>
   </div>
 </article>
 
@@ -143,10 +106,9 @@ fronteiras entre interioridade e exterioridade, natureza e técnica.</p>
 
 </section>
 
-<nav class="passagem" aria-label="Próxima página">
-  <a href="/sobre/">
-    <span class="passagem__rotulo">A seguir</span>
-    <span class="passagem__nome">Sobre a artista</span>
-    <span class="passagem__seta" aria-hidden="true"></span>
+<nav class="passagem">
+  <a href="/laboratorio/">
+    <img class="passagem__seta" src="/assets/img/elementos/seta-espiral.svg" alt="" aria-hidden="true">
+    <span>Ver o laboratório, onde os materiais nascem</span>
   </a>
 </nav>

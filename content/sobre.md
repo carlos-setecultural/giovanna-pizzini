@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 title: Sobre
-description: Giovanna Pizzini, n. 1997, São Paulo. Vive e trabalha em Belo Horizonte. Biografia, statement e currículo.
+description: Giovanna Pizzini, n. 1997, São Paulo. Vive e trabalha em Belo Horizonte. Biografia, texto da artista, texto crítico e currículo.
 ---
 
 <section class="section">
@@ -40,6 +40,8 @@ propondo deslocamentos na percepção do humano em relação ao seu entorno.
 
 <section class="section section--estreita">
 
+## Sobre mim
+
 <blockquote class="statement">
 
 Minha pesquisa situa-se na interseção entre arte, ciência e tecnologia, investigando
@@ -60,6 +62,44 @@ A obra não se configura como representação, mas como ativação, espaço onde
 percepção se co-constroem.
 
 </blockquote>
+
+</section>
+
+<hr class="camadas">
+
+<section class="section section--estreita" id="texto-critico">
+
+## Texto crítico
+
+<p class="capitular">O ser humano é a única espécie no planeta definida por um verbo. Na Psicologia
+encontramos um termo, criado por Heidegger, para compreender o ser humano como um sujeito que
+só existe sendo no mundo: Dasein. Um termo que abrange não só o ser que se faz enquanto se
+constrói, como também, o Ser-com-o-Outro, o Ser-no-Mundo e o Ser-para-a-Morte, estando em
+constante movimento e repleto de possibilidades de ser e existir. E é exatamente isso que a
+artista Giovanna Pizzini resplandece em suas obras.</p>
+
+Desde a construção de cada peça Giovanna cria uma conexão com o material utilizado, seja ele a
+argila ou o Scoby (Cultura Simbiótica de Bactérias e Leveduras), onde estabelece a relação
+entre os processos de produção com os processos da vida e coloca presente nas suas obras a
+dinamicidade do ser que se dá em processos e vive permeado por constantes mudanças e uma
+constante busca por um encontrar-se e habitar-se a si e no mundo.
+
+Pizzini cria uma atmosfera sensível e profunda que convida o espectador a olhar para dentro e
+refletir sobre o seu Eu em Si e o seu Eu no Mundo, e quais afetos tal relação provoca em cada
+um. Tal atmosfera está intrinsecamente ligada com o refletir da Psicologia, pois ambos buscam a
+compreensão do ser humano, suas impermanências e relações.
+
+A artista trabalha com um olhar psicológico que procura compreender o que está dentro e
+analisar o que está fora, desde o início da concepção de suas obras até o momento onde as
+mesmas se encontram com os olhares dos outros. Giovanna produz trabalhos com o propósito de ir
+ao encontro do Outro, atravessá-lo e, principalmente, oferecer uma ferramenta de análise e
+compreensão do ser e sentir. Sendo assim, suas produções não são definidas por um único
+conceito, elas são livres, dinâmicas, repletas de possibilidades e compostas por processos,
+assim como são os seres humanos.
+
+Giovanna Pizzini é, portanto, uma artista que trabalha com o que é humano.
+
+<p class="assinatura-texto">Larissa Camargo, psicóloga e atriz, 2023.</p>
 
 </section>
 

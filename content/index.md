@@ -53,16 +53,16 @@ biocelulose, argila e geotinta.</p>
 ## Trabalhos
 
 <div class="grade-series grade-series--amostra">
-  <a class="serie" href="/trabalhos/#estruturas-do-invisivel">
-    <img src="/assets/img/series/estruturas-do-invisivel.jpg" alt="Fragmentos de biocelulose em tons de âmbar, suspensos em suportes de acetato.">
+  <a class="serie" href="/trabalhos/estruturas-do-invisivel/">
+    <img src="/assets/img/obras/estruturas-do-invisivel/ambar-1.jpg" alt="Placa de biocelulose alaranjada iluminada por trás, com formas escuras suspensas dentro do material.">
     <h3>Estruturas do Invisível</h3>
   </a>
-  <a class="serie" href="/trabalhos/#corpos-difusos">
-    <img src="/assets/img/series/corpos-difusos.jpg" alt="Impressões sobrepostas em tons de ocre, montadas em parede clara.">
+  <a class="serie" href="/trabalhos/corpos-difusos/">
+    <img src="/assets/img/obras/corpos-difusos/sem-titulo-vii.jpg" alt="Duas imagens empilhadas de biocelulose iluminada por trás, em laranja intenso e âmbar.">
     <h3>Corpos difusos</h3>
   </a>
-  <a class="serie" href="/trabalhos/#entre-peles">
-    <img src="/assets/img/series/entre-peles.jpg" alt="Fotografia de pele coberta por uma película translúcida de biocelulose.">
+  <a class="serie" href="/trabalhos/entre-peles/">
+    <img src="/assets/img/obras/entre-peles/sem-titulo-vii.jpg" alt="Boca entreaberta coberta por uma película translúcida de biocelulose.">
     <h3>ENTRE PELES</h3>
   </a>
 </div>

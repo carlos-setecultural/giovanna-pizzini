@@ -236,3 +236,177 @@ da curadoria.
       que a seta parece um rabisco e que isso conversa com o carvão e os
       materiais brutos que a Giovanna usa. Vale lembrar disso quando aparecer
       a tentação de trocá-las por um ícone de seta comum.
+
+## Material novo da Giovanna (08/12/2026)
+
+A Giovanna mandou três pastas — vídeos, fotos e textos — pensadas sobretudo
+para uma **página de laboratório**, que ainda não existe no site. As pastas
+são pesadas e, na data deste registro, ainda não chegaram à máquina.
+
+- [x] **"Statement" virou "Sobre mim".** O texto em primeira pessoa ganhou
+      título visível na página `/sobre/`. A palavra statement também saiu da
+      descrição da página; a classe `.statement` no CSS continua com esse
+      nome, que é só nome de código.
+- [x] **Texto da Larissa Camargo (2023) entrou em `/sobre/`**, entre o "Sobre
+      mim" e o currículo, com assinatura: psicóloga e atriz, 2023.
+- [ ] **O texto da Larissa tem título próprio?** Entrou sob o rótulo "Texto
+      crítico", que é categoria e não título. Se a Larissa deu um título ao
+      texto, ele deve substituir o rótulo.
+- [ ] **Autorização da Larissa Camargo para publicar o texto**, e como ela
+      quer ser creditada.
+- [ ] **Página de laboratório:** decidir o que ela é antes de montar —
+      processo de ateliê? cultivo da biocelulose? registro em vídeo? É o que
+      define a estrutura e o lugar dela no menu.
+- [ ] **Vídeo não entra no repositório.** Arquivo de vídeo é grande e o git
+      não lida bem com ele; a Cloudflare também recusa arquivo acima de
+      25 MB. O caminho é hospedar fora (Vimeo ou YouTube, pode ser não
+      listado) e embutir na página. Decidir onde com o Carlos.
+- [ ] **Curadoria das obras:** a combinação é tratar e subir tudo, ver no
+      site e então decidir o que fica. Enquanto a curadoria não acontecer,
+      nenhuma dessas páginas vai para o ar.
+- [ ] **O logotipo da exposição mudou.** O Carlos avisou que a versão que a
+      Giovanna mandou agora é diferente da que veio no manual de identidade,
+      que é a reproduzida na marca animada da página da exposição. Comparar
+      as duas e refazer a marca se for o caso. **Falta o arquivo** — nada
+      novo chegou à pasta.
+
+### Moldura virtual nas fotos de obra
+
+As fotos chegam sem moldura. Foram escritas três molduras em CSS, todas
+usando as cores da identidade, e uma página temporária `content/molduras.md`
+compara as três com a mesma pintura. Essa página **não está no git** e deve
+ser apagada depois da escolha — é bastidor, não entra no site.
+
+- [x] Escolhida a C (moldura fina), com o filete em tom de madeira.
+- [x] Aplicada só onde cabe: pintura e fotografia impressa. Registro de
+      performance e de instalação ficou sem moldura.
+- [x] `content/molduras.md` apagada.
+
+## As pastas da Giovanna entraram no site (08/12/2026)
+
+Três pastas no Drive, 6,6 GB, lidas por streaming — nada foi baixado para a
+máquina. Entrou a pasta **"Site"**, que é a curada: 50 fotos tratadas em
+1400 px, JPEG a 82%, sem EXIF nem GPS, somando 6,5 MB. O **"Acervo de imagens
+da Gi"** (684 arquivos, 4,4 GB) não foi tocado.
+
+- [x] Cinco páginas de série em `content/trabalhos/`, com as legendas saídas
+      das fichas técnicas da própria artista.
+- [x] `/trabalhos/` virou índice das séries; cada uma leva à sua página.
+- [x] `/laboratorio/` criada, com os vídeos marcados para publicar.
+- [x] Menu ganhou "Laboratório".
+- [x] Moldura: escolhida a **opção C**, com o filete em tom de madeira, tirado
+      da paleta (`--cor-madeira`). Entra só em obra plana e quando a foto
+      mostra a obra de borda a borda. Instalação, escultura e performance
+      ficam sem.
+- [x] A foto de ENTRE PELES que era um print do Photoshop saiu: a série agora
+      tem as fotografias de verdade.
+- [ ] As fotos antigas do protótipo em `assets/img/series/` não são mais
+      usadas por ninguém e podem ser apagadas.
+
+### Conflitos nas fichas — só a artista resolve
+
+- [ ] **Corpos Difusos, Sem título X:** a pasta diz 2025, a ficha técnica diz
+      2024. Está no site como 2024, que é o que a ficha afirma.
+- [ ] **Projeções sobre a pele, Sem título II:** a pasta diz 2023, a ficha diz
+      2024. Está no site como 2024.
+- [ ] **ENTRE PELES, o número VI:** há duas pastas disputando o mesmo número —
+      "Sem título V I", cujo arquivo se chama "Sem titulo VI", e "Sem título,
+      VI", com outra imagem. A primeira entrou como VI; a segunda está no site
+      sem título e sem ficha, esperando resposta.
+- [ ] **ENTRE PELES, Sem título IV:** o arquivo se chama "Consitência perene".
+      É outro título da mesma obra, ou é o título verdadeiro?
+- [ ] **ENTRE PELES não tem IX.** Existe e ficou de fora, ou a numeração pula?
+
+### Obras que entraram sem ficha técnica
+
+Estão no site com "Ficha técnica a confirmar". Falta título completo, ano,
+técnica e dimensões.
+
+- [ ] ENTRE PELES: Sem título V, VI, VIII, X e XI.
+- [ ] Conjunções do Vazio: as três pinturas. Não veio ficha nenhuma dessa
+      série, e as fotos são arquivos RAW sem nome.
+
+### Imagens que ficaram de fora, e por quê
+
+- [ ] **Fotos com rosto de público reconhecível** — há várias, tanto na
+      montagem de "Aquilo que está entre" quanto na performance. Pela regra do
+      projeto, foto de pessoa só com autorização de publicação e crédito.
+      Entraram apenas os quadros em que se vê a artista ou mãos anônimas.
+- [ ] **Bioformações II:** a pasta traz dois arquivos chamados "ChatGPT Image".
+      Comparados com as três fotos RAW da mesma obra, mostram a mesma
+      estrutura de vidro — são versões retocadas, com o fundo limpo, e não
+      obras inventadas. No site entraram as fotografias originais. Vale
+      confirmar com a Giovanna se ela quer as versões limpas no lugar.
+- [ ] **Conjunções do Vazio:** os arquivos "Pintura Abstrata em Tons Terrosos"
+      e "Com moldura" mostram **duas pinturas diferentes entre si e diferentes
+      das três fotografadas na mesma pasta**. Não entraram no site. Precisa
+      saber o que são antes de qualquer uso — se forem imagem gerada, não
+      podem aparecer como registro de obra.
+
+### Vídeo
+
+Oito arquivos, somando mais de 1,2 GB; o da performance sozinho tem 1,1 GB.
+Vídeo não entra no repositório: o git não lida bem com arquivo grande e a
+Cloudflare recusa acima de 25 MB. Cada vídeo está marcado na página com o nome
+do arquivo e o aviso de que falta publicar.
+
+- [ ] Decidir a conta: Vimeo ou YouTube, da Giovanna ou da SETE Cultural.
+- [ ] Publicar os oito e trocar cada cartão pelo vídeo embutido.
+- [ ] Os dois clipes curtos do laboratório vieram baixados do Instagram
+      (prefixo "SaveClip.App"). Pedir o arquivo original: a qualidade é
+      limitada e pode haver crédito de terceiro envolvido.
+
+### Recortes e descrições (08/12/2026, segunda rodada)
+
+- [x] **As fotos presas na parede com fita foram recortadas.** Duas das três
+      pinturas de Conjunções do Vazio mostravam fita crepe e parede em volta;
+      o recorte é feito no arquivo original, antes de reduzir, então não se
+      perdeu definição.
+- [x] **As imagens que vinham de slide ganharam aparo automático.** Nove delas
+      tinham a obra pequena no meio de uma página branca. A borda branca sai
+      sozinha; o branco que fica entre as partes da obra é da própria
+      composição e permanece.
+- [x] **Saiu uma foto da performance** em que aparecia uma pessoa do público —
+      sem rosto, mas com roupa bem reconhecível, e sem mostrar a obra.
+- [x] **As descrições das fotos da performance estavam erradas.** Eu as
+      escrevi a partir de uma folha de contato que li na posição errada, e
+      sete delas descreviam imagens que não eram aquelas. Foram refeitas
+      olhando arquivo por arquivo. As descrições são o que uma pessoa cega
+      ouve no lugar da foto: não podem ser aproximação.
+- [ ] A artista precisa dizer se o recorte ficou do jeito dela — o
+      enquadramento de obra é decisão de quem fez.
+
+### Tela cheia e mais dois recortes (08/12/2026, terceira rodada)
+
+- [x] **Clicar na foto abre a obra em tela cheia**, sobre fundo escuro e com a
+      ficha técnica embaixo. Esc, o × ou um clique fora fecham; as setas do
+      teclado passam de uma obra para a outra na mesma página. A foto virou
+      botão, então também abre pelo teclado. Sem JavaScript a página continua
+      inteira — a foto só não amplia.
+- [x] **Âmbar (Estruturas do Invisível):** a foto mostrava a parede dos dois
+      lados e a barra de madeira em cima. Recortada na placa de biocelulose.
+      É a imagem que ilustra a série na página inicial e em /trabalhos/.
+- [x] **Sem Título I, primeira parte (página da exposição):** saíram a parede,
+      o chão, as fitas e o vaso. Sobrou a pintura.
+- [x] Contato: ficou só "Brasil", sem a cidade.
+- [ ] **Pedir à Giovanna o arquivo original de Sem Título I e de
+      Scyphocrinites.** As cópias que temos vieram da apresentação de
+      novembro e são pequenas (a de Sem Título I ficou com 605 px depois do
+      recorte). Em tela cheia, num monitor grande, isso aparece.
+- [ ] **Endereço de visita para a Giovanna.** Hoje o site só roda nesta
+      máquina. Falta ligar o repositório à Cloudflare Pages para ter um link
+      que abre em qualquer navegador, sem conta e sem senha.
+      Conta da Cloudflare: contatosetecultural@gmail.com.
+      Repositório: `carlos-setecultural/giovanna-pizzini`.
+      Montagem: `npm run build`. Pasta de saída: `_site`. Branch de
+      produção: `main`. Versão do Node: a do `.nvmrc` (20).
+- [x] **`wrangler.jsonc` guarda o nome do projeto.** O endereço de rascunho
+      de cada branch é feito por um comando que não lê o painel da
+      Cloudflare: o nome precisa estar escrito no repositório. Sem esse
+      arquivo, a montagem de qualquer branch falha com "Required Worker
+      name missing" — foi o que aconteceu no primeiro pull request.
+- [x] **O site fica fora dos buscadores enquanto a exposição não abre.**
+      `content/robots.txt` pede para não indexar nada. Quem tem o link entra;
+      quem não tem, não acha.
+- [ ] **No dia da abertura, liberar a busca:** em `content/robots.txt`,
+      trocar `Disallow: /` por `Allow: /`. É uma linha.

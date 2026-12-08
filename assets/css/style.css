@@ -90,7 +90,9 @@
   --cor-apoio-2-ink: var(--cor-marrom);    /* texto de apoio sobre o fundo claro */
   --cor-cinza: var(--cor-marrom);
   --cor-cinza-claro: var(--cor-rosado);    /* filetes e bordas */
-  --cor-cinza-fundo: color-mix(in srgb, var(--cor-rosado) 22%, white); /* fundo de card */
+  --cor-cinza-fundo: color-mix(in srgb, var(--cor-rosado) 22%, white);
+  /* Madeira da moldura: ocre queimado puxado para o marrom profundo. */
+  --cor-madeira: color-mix(in srgb, var(--cor-ocre) 55%, var(--cor-marrom)); /* fundo de card */
 
   /* Cardo só em título e no logotipo. Todo o resto — menu, botões,
      legendas, currículo, poema, texto corrido — é Raleway. Duas fontes
@@ -1663,4 +1665,252 @@ body.exposicao::after {
 .capitular + p { clear: left; }
 @media (max-width: 520px) {
   .capitular::first-letter { font-size: 2.8rem; }
+}
+
+/* ------------------------------------------------------------------
+   Moldura virtual para foto de obra.
+
+   As fotos chegam sem moldura. Estas regras põem a obra dentro de um
+   passe-partout — como numa parede de galeria — sem encostar na
+   imagem: nenhuma delas corta, cobre ou colore a obra. A moldura
+   envolve a imagem, a legenda fica fora dela.
+
+   Usar num <div class="moldura moldura--X"> em volta do <img>, dentro
+   da <figure class="obra">. O "fit-content" faz a moldura abraçar a
+   imagem mesmo quando ela é limitada em altura — sem isso, sobrava
+   passe-partout vazio nas laterais de obra vertical.
+
+   Moldura é para obra plana: pintura, desenho, fotografia impressa.
+   Registro de performance e de instalação não se emoldura — ali a
+   foto é documento, não objeto na parede.
+   ------------------------------------------------------------------ */
+
+.moldura {
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  background: var(--cor-branco);
+}
+
+.moldura img {
+  display: block;
+  width: 100%;
+  background: var(--cor-cinza-fundo);
+}
+
+/* A — Passe-partout: cartão claro em volta, fio finíssimo rente à
+   obra e sombra baixa. É o jeito de museu. */
+.moldura--passe {
+  padding: clamp(1rem, 5.5%, 3rem);
+  background: color-mix(in srgb, var(--cor-rosado) 10%, white);
+  box-shadow:
+    0 1px 1px color-mix(in srgb, var(--cor-marrom) 10%, transparent),
+    0 18px 38px -22px color-mix(in srgb, var(--cor-marrom) 55%, transparent);
+}
+
+.moldura--passe img {
+  outline: 1px solid color-mix(in srgb, var(--cor-rosado) 70%, white);
+  outline-offset: 0;
+}
+
+/* B — Fio e sombra: sem passe-partout. Só um fio de contorno e a
+   sombra que descola a obra do branco da página. O mais discreto. */
+.moldura--fio {
+  padding: 0;
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--cor-rosado) 65%, white),
+    0 14px 30px -20px color-mix(in srgb, var(--cor-marrom) 50%, transparent);
+}
+
+/* C — Moldura fina: filete escuro por fora, passe-partout branco por
+   dentro. Mais presença; combina com pintura. */
+.moldura--fina {
+  padding: clamp(0.35rem, 1.1%, 0.6rem);
+  background: linear-gradient(100deg,
+    color-mix(in srgb, var(--cor-madeira) 82%, black) 0%,
+    var(--cor-madeira) 42%,
+    color-mix(in srgb, var(--cor-madeira) 88%, black) 100%);
+  box-shadow: 0 20px 40px -24px color-mix(in srgb, var(--cor-marrom) 60%, transparent);
+}
+
+.moldura--fina > .moldura__passe {
+  padding: clamp(0.9rem, 4.5%, 2.4rem);
+  background: var(--cor-branco);
+}
+
+/* Dentro da dupla e da obra larga, a imagem tem teto de altura; a
+   moldura acompanha. */
+.obra--larga .moldura img { max-height: 76vh; width: auto; }
+.par .obra .moldura img { max-height: 66vh; width: auto; }
+
+@media (max-width: 36rem) {
+  .moldura--passe { padding: 0.75rem; }
+  .moldura--fina > .moldura__passe { padding: 0.7rem; }
+}
+
+/* Assinatura de texto de terceiro — quem escreveu, o que faz, quando. */
+.assinatura-texto {
+  margin-top: 2rem;
+  color: var(--cor-cinza);
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+/* ------------------------------------------------------------------
+   Vídeo ainda não publicado.
+
+   O site não hospeda vídeo: arquivo de vídeo é grande demais para o
+   repositório e para a Cloudflare. Enquanto o vídeo não sobe para o
+   Vimeo ou o YouTube, fica aqui um cartão dizendo qual é o arquivo.
+   Estes cartões saem da página assim que os vídeos forem publicados.
+   ------------------------------------------------------------------ */
+
+.video-a-publicar {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border: 1px dashed var(--cor-cinza-claro);
+  background: var(--cor-cinza-fundo);
+}
+
+.video-a-publicar h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.video-a-publicar p { margin: 0 0 0.75rem; }
+.video-a-publicar p:last-child { margin-bottom: 0; }
+
+.video-a-publicar__ficha {
+  color: var(--cor-cinza);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.video-a-publicar code {
+  font-size: 0.85em;
+  word-break: break-all;
+}
+
+/* Cada série do índice leva ao seu próprio endereço. */
+.serie-longa h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.serie-longa h2 a:hover,
+.serie-longa h2 a:focus { text-decoration: underline; }
+
+/* ---------- Ver a obra em tela cheia ----------
+   A foto vira botão (ver assets/js/ampliar.js): abre o visor por clique
+   ou pelo teclado. Sem JavaScript o botão não existe e a foto continua
+   sendo só uma foto. */
+
+.ampliar {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: center;
+  line-height: 0;
+  cursor: zoom-in;
+}
+
+.ampliar:focus-visible {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 4px;
+}
+
+/* O visor: a obra sozinha sobre fundo escuro, nada mais na tela. */
+.visor {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1rem, 4vw, 3rem);
+  background: color-mix(in srgb, var(--cor-tinta) 97%, transparent);
+}
+
+.visor[hidden] { display: none; }
+
+/* Enquanto o visor está aberto, a página atrás não rola, e o botão de
+   voltar ao topo sai da frente da obra. */
+body.com-visor { overflow: hidden; }
+body.com-visor .to-top { display: none; }
+
+.visor__quadro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  margin: 0;
+}
+
+/* A obra toma a altura que sobra; a ficha nunca empurra a imagem para
+   fora da tela — se for comprida, ela é que rola. */
+.visor__img {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.visor__legenda {
+  flex: 0 0 auto;
+  max-width: 48rem;
+  max-height: 30%;
+  overflow-y: auto;
+  color: color-mix(in srgb, var(--cor-branco) 82%, transparent);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.visor__legenda strong { color: var(--cor-branco); font-weight: 600; }
+
+.visor__fechar,
+.visor__passo {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem;
+  border: 0;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--cor-branco) 12%, transparent);
+  color: var(--cor-branco);
+  cursor: pointer;
+}
+
+.visor__fechar:hover,
+.visor__passo:hover { background: color-mix(in srgb, var(--cor-branco) 24%, transparent); }
+
+.visor__fechar:focus-visible,
+.visor__passo:focus-visible {
+  outline: 2px solid var(--cor-branco);
+  outline-offset: 3px;
+}
+
+.visor__fechar { top: 1rem; right: 1rem; }
+.visor__passo { top: 50%; transform: translateY(-50%); }
+.visor__passo--antes { left: 1rem; }
+.visor__passo--depois { right: 1rem; }
+.visor__passo[hidden] { display: none; }
+
+@media (max-width: 36rem) {
+  /* No celular as setas descem para o rodapé do visor: ali não cobrem a
+     obra. O espaço delas fica reservado embaixo. */
+  .visor { padding: 3.5rem 0.75rem 4.5rem; }
+  .visor__passo { top: auto; bottom: 1rem; transform: none; }
+  .visor__passo--antes { left: 1.5rem; }
+  .visor__passo--depois { right: 1.5rem; }
 }

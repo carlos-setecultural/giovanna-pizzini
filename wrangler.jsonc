@@ -1,0 +1,18 @@
+// Como a Cloudflare publica este site.
+//
+// O site é estático: o Eleventy monta a pasta _site e a Cloudflare serve
+// os arquivos dela, sem programa nenhum rodando por trás.
+//
+// Este arquivo existe porque o endereço de rascunho de cada branch (o
+// "preview") é feito por um comando que não lê as configurações do
+// painel: o nome precisa estar escrito aqui dentro, no repositório.
+// Sem ele, a montagem da branch falha com "Required Worker name missing".
+//
+// O "name" é o que dá o endereço do site. Mudar aqui muda o endereço.
+{
+  "name": "giovanna-pizzini",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./_site"
+  }
+}
