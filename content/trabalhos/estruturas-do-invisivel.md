@@ -63,7 +63,7 @@ permanecem inscritos.</p>
     <figcaption>Detalhe da instalação.</figcaption>
   </figure>
   <figure class="obra">
-    <img src="/assets/img/obras/estruturas-do-invisivel/ambar-3.jpg" alt="Conjunto de placas de biocelulose e tecidos claros suspensos em barras de madeira, vistos de frente.">
+    <img src="/assets/img/obras/estruturas-do-invisivel/ambar-3.jpg" alt="Placas de biocelulose penduradas em barras de madeira, com tecidos claros drapejados em volta.">
     <figcaption>Detalhe da instalação.</figcaption>
   </figure>
 </div>
@@ -81,19 +81,19 @@ permanecem inscritos.</p>
   </figure>
 
 <figure class="obra obra--larga">
-    <img src="/assets/img/obras/estruturas-do-invisivel/bioformacoes-i-detalhe.jpg" alt="Detalhe da coluna de bioceluloses iluminada, com as camadas do material vistas de perto.">
+    <img src="/assets/img/obras/estruturas-do-invisivel/bioformacoes-i-detalhe.jpg" alt="Detalhe de uma biocelulose iluminada por dentro, em tons de âmbar, sobre fundo escuro.">
     <figcaption>Detalhe da obra.</figcaption>
   </figure>
 
 <h2>Bioformações II</h2>
 
 <figure class="obra obra--larga">
-    <img src="/assets/img/obras/estruturas-do-invisivel/bioformacoes-ii.jpg" alt="Fragmentos de biocelulose em tons de âmbar e castanho, dentro de suportes transparentes empilhados.">
+    <img src="/assets/img/obras/estruturas-do-invisivel/bioformacoes-ii.jpg" alt="Fragmentos de biocelulose em tons de âmbar e castanho, dentro de suportes transparentes, sobre fundo claro.">
     <figcaption><strong>Bioformações II</strong>, 2025. Da série Estruturas do Invisível.<br>Fragmentos de biocelulose (cultura simbiótica de bactérias e leveduras), em diferentes estágios de vida e em diferentes tons; cinco suportes de acetato. Dimensões totais: 35 × 18 × 14 cm.</figcaption>
   </figure>
 
 <figure class="obra obra--larga">
-    <img src="/assets/img/obras/estruturas-do-invisivel/bioformacoes-ii-2.jpg" alt="Vista lateral dos suportes transparentes com fragmentos de biocelulose em diferentes tons.">
+    <img src="/assets/img/obras/estruturas-do-invisivel/bioformacoes-ii-2.jpg" alt="Os mesmos suportes transparentes vistos contra um fundo escuro, com os fragmentos em contraluz.">
     <figcaption>Outra vista da obra.</figcaption>
   </figure>
 
@@ -118,11 +118,11 @@ percepção e permite que cada pessoa estabeleça suas próprias relações e in
 
 <div class="par">
   <figure class="obra">
-    <img src="/assets/img/obras/estruturas-do-invisivel/aquilo-que-esta-entre-2.jpg" alt="A instalação vista de longe, sobre a base de vidro, com a luz quente projetando sombras na parede.">
+    <img src="/assets/img/obras/estruturas-do-invisivel/aquilo-que-esta-entre-2.jpg" alt="A instalação sobre a base de vidro, iluminada em luz quente, com as sombras projetadas na parede.">
     <figcaption>Vista da montagem.</figcaption>
   </figure>
   <figure class="obra">
-    <img src="/assets/img/obras/estruturas-do-invisivel/aquilo-que-esta-entre-3.jpg" alt="Detalhe dos recipientes de vidro com a planta carnívora nepenthes e fragmentos de biocelulose.">
+    <img src="/assets/img/obras/estruturas-do-invisivel/aquilo-que-esta-entre-3.jpg" alt="Outra vista da instalação, com os recipientes de vidro alinhados sobre a prateleira.">
     <figcaption>Detalhe da instalação.</figcaption>
   </figure>
 </div>

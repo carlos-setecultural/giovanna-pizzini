@@ -99,39 +99,39 @@ permanecem no espaço, configurando uma instauração que prolonga a ação para
 performance.</p>
 
 <figure class="obra obra--larga">
-    <img src="/assets/img/obras/projecoes-sobre-a-pele/projecoes-sobre-a-mesa-1.jpg" alt="A artista deitada sobre uma mesa coberta por tecido cor de pele, numa sala clara com plantas.">
+    <img src="/assets/img/obras/projecoes-sobre-a-pele/projecoes-sobre-a-mesa-1.jpg" alt="Mãos do público depositando películas de biocelulose sobre o corpo da artista, ao lado de tigelas de vidro.">
     <figcaption><strong>Projeções sobre a mesa</strong>, 2023. Fotoperformance.<br>Múltiplo. Impressão photo matte sobre papel algodão. 29,7 × 42 cm cada.<br>Fotografia técnica: André Dala.</figcaption>
   </figure>
 
 <div class="par">
   <figure class="obra">
-    <img src="/assets/img/obras/projecoes-sobre-a-pele/projecoes-sobre-a-mesa-2.jpg" alt="A artista deitada, de olhos fechados, com películas de biocelulose sobre o rosto e o peito.">
+    <img src="/assets/img/obras/projecoes-sobre-a-pele/projecoes-sobre-a-mesa-2.jpg" alt="Mãos sobre o corpo da artista, com tigelas de vidro e películas de biocelulose na mesa.">
     <figcaption>Fotografia técnica: André Dala.</figcaption>
   </figure>
   <figure class="obra">
-    <img src="/assets/img/obras/projecoes-sobre-a-pele/projecoes-sobre-a-mesa-3.jpg" alt="Mãos do público depositando uma película de biocelulose sobre a perna da artista.">
-    <figcaption>Fotografia técnica: André Dala.</figcaption>
-  </figure>
-</div>
-
-<div class="par">
-  <figure class="obra">
-    <img src="/assets/img/obras/projecoes-sobre-a-pele/projecoes-sobre-a-mesa-4.jpg" alt="Películas de biocelulose acumuladas sobre o corpo da artista, ao lado de uma tigela de vidro.">
-    <figcaption>Fotografia técnica: André Dala.</figcaption>
-  </figure>
-  <figure class="obra">
-    <img src="/assets/img/obras/projecoes-sobre-a-pele/projecoes-sobre-a-mesa-5.jpg" alt="A artista reclinada, coberta por camadas de biocelulose, com a cabeça voltada para trás.">
+    <img src="/assets/img/obras/projecoes-sobre-a-pele/projecoes-sobre-a-mesa-3.jpg" alt="Uma mão do público pressiona uma película de biocelulose sobre a perna da artista.">
     <figcaption>Fotografia técnica: André Dala.</figcaption>
   </figure>
 </div>
 
 <div class="par">
   <figure class="obra">
-    <img src="/assets/img/obras/projecoes-sobre-a-pele/projecoes-sobre-a-mesa-6.jpg" alt="A artista sentada na mesa, o corpo ainda coberto por películas de biocelulose.">
+    <img src="/assets/img/obras/projecoes-sobre-a-pele/projecoes-sobre-a-mesa-4.jpg" alt="Duas mãos do público recolhem uma película de biocelulose de dentro de uma tigela de vidro.">
     <figcaption>Fotografia técnica: André Dala.</figcaption>
   </figure>
   <figure class="obra">
-    <img src="/assets/img/obras/projecoes-sobre-a-pele/projecoes-sobre-a-mesa-8.jpg" alt="Uma única película de biocelulose deixada na parede branca, com a sombra alongada ao lado.">
+    <img src="/assets/img/obras/projecoes-sobre-a-pele/projecoes-sobre-a-mesa-5.jpg" alt="O corpo da artista coberto por películas de biocelulose, com tigelas de vidro ao lado.">
+    <figcaption>Fotografia técnica: André Dala.</figcaption>
+  </figure>
+</div>
+
+<div class="par">
+  <figure class="obra">
+    <img src="/assets/img/obras/projecoes-sobre-a-pele/projecoes-sobre-a-mesa-6.jpg" alt="A artista de pé num pátio com plantas, as mãos sobre a cabeça segurando uma película de biocelulose.">
+    <figcaption>Fotografia técnica: André Dala.</figcaption>
+  </figure>
+  <figure class="obra">
+    <img src="/assets/img/obras/projecoes-sobre-a-pele/projecoes-sobre-a-mesa-7.jpg" alt="Uma única película de biocelulose deixada na parede clara, com a sombra alongada ao lado.">
     <figcaption>Fotografia técnica: André Dala.</figcaption>
   </figure>
 </div>

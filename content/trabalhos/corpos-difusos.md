@@ -55,7 +55,7 @@ experiências de diferentes tempos podem se encontrar e produzir novas narrativa
   </figure>
 
 <figure class="obra obra--larga">
-    <img src="/assets/img/obras/corpos-difusos/sem-titulo-iv.jpg" alt="Dois fragmentos escuros de biocelulose suspensos em líquido âmbar, com bolhas.">
+    <img src="/assets/img/obras/corpos-difusos/sem-titulo-iv.jpg" alt="Duas fotografias verticais de fragmentos escuros de biocelulose suspensos em líquido âmbar.">
     <figcaption><strong>Sem título IV</strong>, 2023. Da série Corpos Difusos.<br>Pigmento mineral sobre papel algodão. 64 × 35 × 0,5 cm. Tiragem 1/5.</figcaption>
   </figure>
 
@@ -75,7 +75,7 @@ experiências de diferentes tempos podem se encontrar e produzir novas narrativa
   </figure>
 
 <figure class="obra obra--larga">
-    <img src="/assets/img/obras/corpos-difusos/sem-titulo-viii.jpg" alt="Quatro fotografias de biocelulose em tons de âmbar, sobrepostas em escada.">
+    <img src="/assets/img/obras/corpos-difusos/sem-titulo-viii.jpg" alt="Várias fotografias de biocelulose em tons de âmbar, sobrepostas em escada.">
     <figcaption><strong>Sem título VIII</strong>, 2024. Da série Corpos Difusos.<br>Pigmento mineral sobre papel algodão. 60 × 81 × 0,5 cm. Tiragem 1/5.</figcaption>
   </figure>
 
@@ -85,7 +85,7 @@ experiências de diferentes tempos podem se encontrar e produzir novas narrativa
   </figure>
 
 <figure class="obra obra--larga">
-    <img src="/assets/img/obras/corpos-difusos/sem-titulo-x.jpg" alt="Composição de imagens sobrepostas em tons de cinza, creme e azul-esverdeado.">
+    <img src="/assets/img/obras/corpos-difusos/sem-titulo-x.jpg" alt="Composição de imagens sobrepostas: biocelulose em tons de âmbar e creme, com recortes acinzentados por cima.">
     <figcaption><strong>Sem título X</strong>, 2024. Da série Corpos Difusos.<br>Pigmento mineral sobre papel algodão. 75 × 85 × 0,5 cm. Tiragem 1/5.</figcaption>
   </figure>
 

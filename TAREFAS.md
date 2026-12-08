@@ -355,3 +355,23 @@ do arquivo e o aviso de que falta publicar.
 - [ ] Os dois clipes curtos do laboratório vieram baixados do Instagram
       (prefixo "SaveClip.App"). Pedir o arquivo original: a qualidade é
       limitada e pode haver crédito de terceiro envolvido.
+
+### Recortes e descrições (08/12/2026, segunda rodada)
+
+- [x] **As fotos presas na parede com fita foram recortadas.** Duas das três
+      pinturas de Conjunções do Vazio mostravam fita crepe e parede em volta;
+      o recorte é feito no arquivo original, antes de reduzir, então não se
+      perdeu definição.
+- [x] **As imagens que vinham de slide ganharam aparo automático.** Nove delas
+      tinham a obra pequena no meio de uma página branca. A borda branca sai
+      sozinha; o branco que fica entre as partes da obra é da própria
+      composição e permanece.
+- [x] **Saiu uma foto da performance** em que aparecia uma pessoa do público —
+      sem rosto, mas com roupa bem reconhecível, e sem mostrar a obra.
+- [x] **As descrições das fotos da performance estavam erradas.** Eu as
+      escrevi a partir de uma folha de contato que li na posição errada, e
+      sete delas descreviam imagens que não eram aquelas. Foram refeitas
+      olhando arquivo por arquivo. As descrições são o que uma pessoa cega
+      ouve no lugar da foto: não podem ser aproximação.
+- [ ] A artista precisa dizer se o recorte ficou do jeito dela — o
+      enquadramento de obra é decisão de quem fez.
