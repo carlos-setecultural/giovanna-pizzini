@@ -395,4 +395,10 @@ do arquivo e o aviso de que falta publicar.
       recorte). Em tela cheia, num monitor grande, isso aparece.
 - [ ] **Endereço de visita para a Giovanna.** Hoje o site só roda nesta
       máquina. Falta publicar na Cloudflare Pages para ter um link que abre em
-      qualquer navegador, sem conta e sem senha — ver a tarefa de infraestrutura.
+      qualquer navegador, sem conta e sem senha. Conta da Cloudflare:
+      contatosetecultural@gmail.com. Repositório: carlos-setecultural/giovanna-pizzini.
+      Build: ; pasta de saída: ; branch de produção: .
+- [x] **O site sai da busca enquanto a exposição não abre.**       diz aos buscadores para não indexar nada. Quem tem o link entra; quem não
+      tem, não acha.
+- [ ] **No dia em que a exposição abrir, liberar a busca:** em
+      , trocar  por . É uma linha.

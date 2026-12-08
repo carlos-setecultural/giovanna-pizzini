@@ -1,0 +1,4 @@
+# Enquanto a exposição não abre, o site fica fora dos buscadores.
+# Para liberar, troque Disallow por Allow (ou apague este arquivo).
+User-agent: *
+Disallow: /
