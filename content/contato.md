@@ -10,6 +10,6 @@ description: Como entrar em contato com a artista Giovanna Pizzini.
 
 <p class="lede">Para convites, exposições, textos críticos e aquisição de obras.</p>
 
-<p class="ficha">Belo Horizonte, MG, Brasil</p>
+<p class="ficha">Brasil</p>
 
 </section>

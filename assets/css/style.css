@@ -1799,3 +1799,118 @@ body.exposicao::after {
 
 .serie-longa h2 a:hover,
 .serie-longa h2 a:focus { text-decoration: underline; }
+
+/* ---------- Ver a obra em tela cheia ----------
+   A foto vira botão (ver assets/js/ampliar.js): abre o visor por clique
+   ou pelo teclado. Sem JavaScript o botão não existe e a foto continua
+   sendo só uma foto. */
+
+.ampliar {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: center;
+  line-height: 0;
+  cursor: zoom-in;
+}
+
+.ampliar:focus-visible {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 4px;
+}
+
+/* O visor: a obra sozinha sobre fundo escuro, nada mais na tela. */
+.visor {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1rem, 4vw, 3rem);
+  background: color-mix(in srgb, var(--cor-tinta) 97%, transparent);
+}
+
+.visor[hidden] { display: none; }
+
+/* Enquanto o visor está aberto, a página atrás não rola, e o botão de
+   voltar ao topo sai da frente da obra. */
+body.com-visor { overflow: hidden; }
+body.com-visor .to-top { display: none; }
+
+.visor__quadro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  margin: 0;
+}
+
+/* A obra toma a altura que sobra; a ficha nunca empurra a imagem para
+   fora da tela — se for comprida, ela é que rola. */
+.visor__img {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.visor__legenda {
+  flex: 0 0 auto;
+  max-width: 48rem;
+  max-height: 30%;
+  overflow-y: auto;
+  color: color-mix(in srgb, var(--cor-branco) 82%, transparent);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.visor__legenda strong { color: var(--cor-branco); font-weight: 600; }
+
+.visor__fechar,
+.visor__passo {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem;
+  border: 0;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--cor-branco) 12%, transparent);
+  color: var(--cor-branco);
+  cursor: pointer;
+}
+
+.visor__fechar:hover,
+.visor__passo:hover { background: color-mix(in srgb, var(--cor-branco) 24%, transparent); }
+
+.visor__fechar:focus-visible,
+.visor__passo:focus-visible {
+  outline: 2px solid var(--cor-branco);
+  outline-offset: 3px;
+}
+
+.visor__fechar { top: 1rem; right: 1rem; }
+.visor__passo { top: 50%; transform: translateY(-50%); }
+.visor__passo--antes { left: 1rem; }
+.visor__passo--depois { right: 1rem; }
+.visor__passo[hidden] { display: none; }
+
+@media (max-width: 36rem) {
+  /* No celular as setas descem para o rodapé do visor: ali não cobrem a
+     obra. O espaço delas fica reservado embaixo. */
+  .visor { padding: 3.5rem 0.75rem 4.5rem; }
+  .visor__passo { top: auto; bottom: 1rem; transform: none; }
+  .visor__passo--antes { left: 1.5rem; }
+  .visor__passo--depois { right: 1.5rem; }
+}

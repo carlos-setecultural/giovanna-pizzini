@@ -19,7 +19,7 @@ fronteiras entre interioridade e exterioridade, natureza e técnica.</p>
 <section class="section">
 
 <article class="serie-longa" id="estruturas-do-invisivel">
-  <img src="/assets/img/obras/estruturas-do-invisivel/ambar-1.jpg" alt="Placa de biocelulose alaranjada iluminada por trás, pendurada numa barra de madeira.">
+  <img src="/assets/img/obras/estruturas-do-invisivel/ambar-1.jpg" alt="Placa de biocelulose alaranjada iluminada por trás, com formas escuras suspensas dentro do material.">
   <div class="serie-longa__texto">
     <h2><a href="/trabalhos/estruturas-do-invisivel/">Estruturas do Invisível</a></h2>
     <p class="ficha">2023 — 2026</p>

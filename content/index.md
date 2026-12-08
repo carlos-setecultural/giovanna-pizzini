@@ -54,7 +54,7 @@ biocelulose, argila e geotinta.</p>
 
 <div class="grade-series grade-series--amostra">
   <a class="serie" href="/trabalhos/estruturas-do-invisivel/">
-    <img src="/assets/img/obras/estruturas-do-invisivel/ambar-1.jpg" alt="Placa de biocelulose alaranjada iluminada por trás, pendurada numa barra de madeira.">
+    <img src="/assets/img/obras/estruturas-do-invisivel/ambar-1.jpg" alt="Placa de biocelulose alaranjada iluminada por trás, com formas escuras suspensas dentro do material.">
     <h3>Estruturas do Invisível</h3>
   </a>
   <a class="serie" href="/trabalhos/corpos-difusos/">

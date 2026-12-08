@@ -110,7 +110,7 @@ acompanhamento de Cláudia Madella-Auricchio.</p>
 
 <div class="par">
   <figure class="obra">
-    <img src="/assets/img/obras/sem-titulo-i-a.jpg" alt="Pintura vertical em barro e carvão sobre tela, com uma forma central escura envolvida por camadas de ocre.">
+    <img src="/assets/img/obras/sem-titulo-i-a.jpg" alt="Pintura em barro e carvão sobre tela crua, com uma forma central escura envolvida por camadas de ocre.">
     <figcaption>
       <strong>Sem Título I</strong>, 2022–2025. Políptico.<br>
       Barro, carvão, giz pastel cerâmico e cera vegetal sobre tela. 84 × 30 × 2 cm.

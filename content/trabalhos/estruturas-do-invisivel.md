@@ -53,7 +53,7 @@ icnofósseis, compreendendo a paisagem como um arquivo vivo, onde matéria, mem�
 permanecem inscritos.</p>
 
 <figure class="obra obra--larga">
-    <img src="/assets/img/obras/estruturas-do-invisivel/ambar-1.jpg" alt="Placa de biocelulose alaranjada iluminada por trás, pendurada numa barra de madeira, com formas escuras no interior.">
+    <img src="/assets/img/obras/estruturas-do-invisivel/ambar-1.jpg" alt="Placa de biocelulose alaranjada iluminada por trás, com formas escuras suspensas dentro do material.">
     <figcaption><strong>Âmbar</strong>, 2026. Da série Estruturas do Invisível.<br>Instalação composta por cinco placas de biocelulose, folhas secas, tecido de algodão com tingimento botânico, pigmentos minerais, frotagem em giz pastel seco e cerâmica. Dimensões aproximadas: 4 × 4 × 4 m.</figcaption>
   </figure>
 

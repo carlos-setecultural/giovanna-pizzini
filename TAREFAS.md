@@ -375,3 +375,24 @@ do arquivo e o aviso de que falta publicar.
       ouve no lugar da foto: não podem ser aproximação.
 - [ ] A artista precisa dizer se o recorte ficou do jeito dela — o
       enquadramento de obra é decisão de quem fez.
+
+### Tela cheia e mais dois recortes (08/12/2026, terceira rodada)
+
+- [x] **Clicar na foto abre a obra em tela cheia**, sobre fundo escuro e com a
+      ficha técnica embaixo. Esc, o × ou um clique fora fecham; as setas do
+      teclado passam de uma obra para a outra na mesma página. A foto virou
+      botão, então também abre pelo teclado. Sem JavaScript a página continua
+      inteira — a foto só não amplia.
+- [x] **Âmbar (Estruturas do Invisível):** a foto mostrava a parede dos dois
+      lados e a barra de madeira em cima. Recortada na placa de biocelulose.
+      É a imagem que ilustra a série na página inicial e em /trabalhos/.
+- [x] **Sem Título I, primeira parte (página da exposição):** saíram a parede,
+      o chão, as fitas e o vaso. Sobrou a pintura.
+- [x] Contato: ficou só Brasil, sem a cidade.
+- [ ] **Pedir à Giovanna o arquivo original de Sem Título I e de
+      Scyphocrinites.** As cópias que temos vieram da apresentação de
+      novembro e são pequenas (a de Sem Título I ficou com 605 px depois do
+      recorte). Em tela cheia, num monitor grande, isso aparece.
+- [ ] **Endereço de visita para a Giovanna.** Hoje o site só roda nesta
+      máquina. Falta publicar na Cloudflare Pages para ter um link que abre em
+      qualquer navegador, sem conta e sem senha — ver a tarefa de infraestrutura.
