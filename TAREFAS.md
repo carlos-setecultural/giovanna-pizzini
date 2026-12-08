@@ -236,3 +236,48 @@ da curadoria.
       que a seta parece um rabisco e que isso conversa com o carvão e os
       materiais brutos que a Giovanna usa. Vale lembrar disso quando aparecer
       a tentação de trocá-las por um ícone de seta comum.
+
+## Material novo da Giovanna (08/12/2026)
+
+A Giovanna mandou três pastas — vídeos, fotos e textos — pensadas sobretudo
+para uma **página de laboratório**, que ainda não existe no site. As pastas
+são pesadas e, na data deste registro, ainda não chegaram à máquina.
+
+- [x] **"Statement" virou "Sobre mim".** O texto em primeira pessoa ganhou
+      título visível na página `/sobre/`. A palavra statement também saiu da
+      descrição da página; a classe `.statement` no CSS continua com esse
+      nome, que é só nome de código.
+- [x] **Texto da Larissa Camargo (2023) entrou em `/sobre/`**, entre o "Sobre
+      mim" e o currículo, com assinatura: psicóloga e atriz, 2023.
+- [ ] **O texto da Larissa tem título próprio?** Entrou sob o rótulo "Texto
+      crítico", que é categoria e não título. Se a Larissa deu um título ao
+      texto, ele deve substituir o rótulo.
+- [ ] **Autorização da Larissa Camargo para publicar o texto**, e como ela
+      quer ser creditada.
+- [ ] **Página de laboratório:** decidir o que ela é antes de montar —
+      processo de ateliê? cultivo da biocelulose? registro em vídeo? É o que
+      define a estrutura e o lugar dela no menu.
+- [ ] **Vídeo não entra no repositório.** Arquivo de vídeo é grande e o git
+      não lida bem com ele; a Cloudflare também recusa arquivo acima de
+      25 MB. O caminho é hospedar fora (Vimeo ou YouTube, pode ser não
+      listado) e embutir na página. Decidir onde com o Carlos.
+- [ ] **Curadoria das obras:** a combinação é tratar e subir tudo, ver no
+      site e então decidir o que fica. Enquanto a curadoria não acontecer,
+      nenhuma dessas páginas vai para o ar.
+- [ ] **O logotipo da exposição mudou.** O Carlos avisou que a versão que a
+      Giovanna mandou agora é diferente da que veio no manual de identidade,
+      que é a reproduzida na marca animada da página da exposição. Comparar
+      as duas e refazer a marca se for o caso. **Falta o arquivo** — nada
+      novo chegou à pasta.
+
+### Moldura virtual nas fotos de obra
+
+As fotos chegam sem moldura. Foram escritas três molduras em CSS, todas
+usando as cores da identidade, e uma página temporária `content/molduras.md`
+compara as três com a mesma pintura. Essa página **não está no git** e deve
+ser apagada depois da escolha — é bastidor, não entra no site.
+
+- [ ] Escolher entre A (passe-partout), B (fio e sombra) e C (moldura fina).
+- [ ] Aplicar a escolhida só onde cabe: pintura, desenho e fotografia
+      impressa. Registro de performance e de instalação fica sem moldura.
+- [ ] Apagar `content/molduras.md` depois da escolha.

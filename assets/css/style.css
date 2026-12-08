@@ -1664,3 +1664,89 @@ body.exposicao::after {
 @media (max-width: 520px) {
   .capitular::first-letter { font-size: 2.8rem; }
 }
+
+/* ------------------------------------------------------------------
+   Moldura virtual para foto de obra.
+
+   As fotos chegam sem moldura. Estas regras põem a obra dentro de um
+   passe-partout — como numa parede de galeria — sem encostar na
+   imagem: nenhuma delas corta, cobre ou colore a obra. A moldura
+   envolve a imagem, a legenda fica fora dela.
+
+   Usar num <div class="moldura moldura--X"> em volta do <img>, dentro
+   da <figure class="obra">. O "fit-content" faz a moldura abraçar a
+   imagem mesmo quando ela é limitada em altura — sem isso, sobrava
+   passe-partout vazio nas laterais de obra vertical.
+
+   Moldura é para obra plana: pintura, desenho, fotografia impressa.
+   Registro de performance e de instalação não se emoldura — ali a
+   foto é documento, não objeto na parede.
+   ------------------------------------------------------------------ */
+
+.moldura {
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  background: var(--cor-branco);
+}
+
+.moldura img {
+  display: block;
+  width: 100%;
+  background: var(--cor-cinza-fundo);
+}
+
+/* A — Passe-partout: cartão claro em volta, fio finíssimo rente à
+   obra e sombra baixa. É o jeito de museu. */
+.moldura--passe {
+  padding: clamp(1rem, 5.5%, 3rem);
+  background: color-mix(in srgb, var(--cor-rosado) 10%, white);
+  box-shadow:
+    0 1px 1px color-mix(in srgb, var(--cor-marrom) 10%, transparent),
+    0 18px 38px -22px color-mix(in srgb, var(--cor-marrom) 55%, transparent);
+}
+
+.moldura--passe img {
+  outline: 1px solid color-mix(in srgb, var(--cor-rosado) 70%, white);
+  outline-offset: 0;
+}
+
+/* B — Fio e sombra: sem passe-partout. Só um fio de contorno e a
+   sombra que descola a obra do branco da página. O mais discreto. */
+.moldura--fio {
+  padding: 0;
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--cor-rosado) 65%, white),
+    0 14px 30px -20px color-mix(in srgb, var(--cor-marrom) 50%, transparent);
+}
+
+/* C — Moldura fina: filete escuro por fora, passe-partout branco por
+   dentro. Mais presença; combina com pintura. */
+.moldura--fina {
+  padding: clamp(0.3rem, 0.9%, 0.5rem);
+  background: var(--cor-marrom);
+  box-shadow: 0 20px 40px -24px color-mix(in srgb, var(--cor-marrom) 60%, transparent);
+}
+
+.moldura--fina > .moldura__passe {
+  padding: clamp(0.9rem, 4.5%, 2.4rem);
+  background: var(--cor-branco);
+}
+
+/* Dentro da dupla e da obra larga, a imagem tem teto de altura; a
+   moldura acompanha. */
+.obra--larga .moldura img { max-height: 76vh; width: auto; }
+.par .obra .moldura img { max-height: 66vh; width: auto; }
+
+@media (max-width: 36rem) {
+  .moldura--passe { padding: 0.75rem; }
+  .moldura--fina > .moldura__passe { padding: 0.7rem; }
+}
+
+/* Assinatura de texto de terceiro — quem escreveu, o que faz, quando. */
+.assinatura-texto {
+  margin-top: 2rem;
+  color: var(--cor-cinza);
+  font-size: 0.95rem;
+  font-style: italic;
+}
