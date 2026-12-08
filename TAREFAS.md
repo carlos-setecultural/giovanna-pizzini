@@ -400,6 +400,11 @@ do arquivo e o aviso de que falta publicar.
       Repositório: `carlos-setecultural/giovanna-pizzini`.
       Montagem: `npm run build`. Pasta de saída: `_site`. Branch de
       produção: `main`. Versão do Node: a do `.nvmrc` (20).
+- [x] **`wrangler.jsonc` guarda o nome do projeto.** O endereço de rascunho
+      de cada branch é feito por um comando que não lê o painel da
+      Cloudflare: o nome precisa estar escrito no repositório. Sem esse
+      arquivo, a montagem de qualquer branch falha com "Required Worker
+      name missing" — foi o que aconteceu no primeiro pull request.
 - [x] **O site fica fora dos buscadores enquanto a exposição não abre.**
       `content/robots.txt` pede para não indexar nada. Quem tem o link entra;
       quem não tem, não acha.
