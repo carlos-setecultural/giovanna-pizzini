@@ -388,17 +388,20 @@ do arquivo e o aviso de que falta publicar.
       É a imagem que ilustra a série na página inicial e em /trabalhos/.
 - [x] **Sem Título I, primeira parte (página da exposição):** saíram a parede,
       o chão, as fitas e o vaso. Sobrou a pintura.
-- [x] Contato: ficou só Brasil, sem a cidade.
+- [x] Contato: ficou só "Brasil", sem a cidade.
 - [ ] **Pedir à Giovanna o arquivo original de Sem Título I e de
       Scyphocrinites.** As cópias que temos vieram da apresentação de
       novembro e são pequenas (a de Sem Título I ficou com 605 px depois do
       recorte). Em tela cheia, num monitor grande, isso aparece.
 - [ ] **Endereço de visita para a Giovanna.** Hoje o site só roda nesta
-      máquina. Falta publicar na Cloudflare Pages para ter um link que abre em
-      qualquer navegador, sem conta e sem senha. Conta da Cloudflare:
-      contatosetecultural@gmail.com. Repositório: carlos-setecultural/giovanna-pizzini.
-      Build: ; pasta de saída: ; branch de produção: .
-- [x] **O site sai da busca enquanto a exposição não abre.**       diz aos buscadores para não indexar nada. Quem tem o link entra; quem não
-      tem, não acha.
-- [ ] **No dia em que a exposição abrir, liberar a busca:** em
-      , trocar  por . É uma linha.
+      máquina. Falta ligar o repositório à Cloudflare Pages para ter um link
+      que abre em qualquer navegador, sem conta e sem senha.
+      Conta da Cloudflare: contatosetecultural@gmail.com.
+      Repositório: `carlos-setecultural/giovanna-pizzini`.
+      Montagem: `npm run build`. Pasta de saída: `_site`. Branch de
+      produção: `main`. Versão do Node: a do `.nvmrc` (20).
+- [x] **O site fica fora dos buscadores enquanto a exposição não abre.**
+      `content/robots.txt` pede para não indexar nada. Quem tem o link entra;
+      quem não tem, não acha.
+- [ ] **No dia da abertura, liberar a busca:** em `content/robots.txt`,
+      trocar `Disallow: /` por `Allow: /`. É uma linha.
